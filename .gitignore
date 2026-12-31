@@ -1,0 +1,10 @@
+# Draft videos. Finished intros in backgrounds/intros/ and loops in backgrounds/loops/ are tracked.
+extras/**/*.mp4
+*.mkv
+*.mov
+
+# OS and editor artifacts
+.DS_Store
+*.swp
+*.swo
+*~

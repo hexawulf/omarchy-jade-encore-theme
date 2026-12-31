@@ -1,0 +1,43 @@
+# Jade Encore (空凳候場) - Omarchy 4.6
+# Dark slate-teal opera android theme
+# WCAG AAA body text, AA ANSI, deut-safe
+
+mode = "dark"
+
+background = "#172022"
+dark_background = "#101719"
+darker_background = "#0B1012"
+lighter_background = "#212D30"
+
+selection = "#2E4347"
+selection_foreground = "#F4F1EA"
+
+foreground = "#E6E2D9"
+bright_foreground = "#F4F1EA"
+light_foreground = "#AEB8B6"
+muted = "#86989B"
+dark_foreground = "#86989B"
+
+accent = "#EA7260"
+icon_mark = "#EA7260"
+splash_accent = "#7BC99C"
+splash_foreground = "#E6E2D9"
+
+hyprland_active_border = "rgba(ea7260ee) rgba(7bc99cee) 45deg"
+hyprland_inactive_border = "rgba(2f3e41cc)"
+
+red = "#EA7260"
+green = "#7BC99C"
+yellow = "#E6C476"
+blue = "#689EE0"
+magenta = "#DC8CC2"
+cyan = "#92E3EA"
+orange = "#E29560"
+brown = "#B89474"
+
+bright_red = "#F59684"
+bright_green = "#A4E0BA"
+bright_yellow = "#F5DC9A"
+bright_blue = "#86B4EC"
+bright_magenta = "#E6A0CE"
+bright_cyan = "#B8F2F6"

@@ -1,0 +1,24 @@
+# Jade Encore (空凳候場) for Ghostty
+background = #172022
+foreground = #E6E2D9
+cursor-color = #EA7260
+cursor-text = #172022
+selection-background = #2E4347
+selection-foreground = #F4F1EA
+split-divider-color = #2F3E41
+palette = 0=#172022
+palette = 1=#EA7260
+palette = 2=#7BC99C
+palette = 3=#E6C476
+palette = 4=#689EE0
+palette = 5=#DC8CC2
+palette = 6=#92E3EA
+palette = 7=#E6E2D9
+palette = 8=#86989B
+palette = 9=#F59684
+palette = 10=#A4E0BA
+palette = 11=#F5DC9A
+palette = 12=#86B4EC
+palette = 13=#E6A0CE
+palette = 14=#B8F2F6
+palette = 15=#F4F1EA

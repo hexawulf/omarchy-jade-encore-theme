@@ -1,0 +1,132 @@
+# Jade Encore (空凳候場) - Omarchy Shell surface tokens
+# Dark slate-teal canvas, deep cyclorama bar, porcelain ink, and lacquer-red/jade accents.
+
+[bar]
+background = "#101719"
+background-alpha = 0.88
+text = "#E6E2D9"
+active = "#EA7260"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "rgba(ea7260ee) rgba(7bc99cee) 45deg"
+active-border-foreground = "#EA7260"
+
+[controls]
+normal-color = "#E6E2D9"
+normal-fill-alpha = 0.05
+normal-border = "#2F3E41"
+normal-border-width = 1
+normal-border-alpha = 0.65
+hover-cursor-color = "#F59684"
+hover-cursor-fill-alpha = 0.14
+hover-cursor-border = "#EA7260"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.72
+focus-color = "#EA7260"
+focus-fill-alpha = 0.16
+focus-border = "#EA7260"
+focus-border-width = 1
+focus-border-alpha = 0.88
+selected-color = "#7BC99C"
+selected-fill-alpha = 0.20
+selected-border = "#EA7260"
+selected-border-width = 1
+selected-border-alpha = 0.82
+pressed-fill-alpha = 0.28
+selection-fill-alpha = 0.40
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background = "#172022"
+background-alpha = 0.94
+text = "#E6E2D9"
+border = "#EA7260"
+border-alpha = 0.95
+border-width = 1
+
+[tooltip]
+background = "#212D30"
+background-alpha = 0.96
+text = "#E6E2D9"
+border = "#2F3E41"
+border-alpha = 0.95
+
+[notifications]
+background = "#172022"
+background-alpha = 0.94
+text = "#E6E2D9"
+border = "#EA7260"
+border-alpha = 0.95
+border-width = 2
+countdown = "#7BC99C"
+
+[launcher]
+background = "#172022"
+background-alpha = 0.94
+text = "#E6E2D9"
+border = "#EA7260"
+border-alpha = 0.95
+scrim = "#0B1012"
+scrim-alpha = 0.55
+selected-background = "#2E4347"
+selected-background-alpha = 0.95
+selected-text = "#F4F1EA"
+selected-border = "#EA7260"
+selected-border-alpha = 0.90
+
+[menu]
+background = "#172022"
+background-alpha = 0.95
+text = "#E6E2D9"
+border = "#EA7260"
+border-alpha = 0.90
+scrim = "#0B1012"
+scrim-alpha = 0.50
+selected-background = "#2E4347"
+selected-background-alpha = 0.95
+selected-text = "#F4F1EA"
+selected-border = "#EA7260"
+selected-border-alpha = 0.88
+
+[polkit]
+background = "#172022"
+background-alpha = 0.95
+text = "#E6E2D9"
+text-error = "#EA7260"
+border = "#EA7260"
+border-error = "#EA7260"
+border-alpha = 1.0
+scrim = "#0B1012"
+scrim-alpha = 0.55
+accent = "#EA7260"
+
+[lock]
+background = "#172022"
+background-alpha = 0.88
+text = "#E6E2D9"
+placeholder = "#86989B"
+text-error = "#EA7260"
+border = "#2F3E41"
+border-active = "#EA7260"
+border-error = "#EA7260"
+border-alpha = 1.0
+selection = "#2E4347"
+selection-alpha = 0.55
+
+[image-picker]
+scrim = "#0B1012"
+scrim-alpha = 0.48
+text = "#E6E2D9"
+selected-border = "#EA7260"
+selected-border-alpha = 1.0
+unselected-border = "#2F3E41"
+unselected-border-alpha = 0.50
