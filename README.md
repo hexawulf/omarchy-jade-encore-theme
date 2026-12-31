@@ -2,14 +2,14 @@
 
 # Jade Encore — 空凳候場
 
-A dark slate-teal theme for [Omarchy Linux](https://omarchy.org/) 4.6 built from a quiet backstage scene of a Taiwanese opera android. It includes a matched [Ghostty](https://ghostty.org/) theme, a custom [Fastfetch](https://github.com/fastfetch-cli/fastfetch) pixel-art layout, and an ease-out zoom intro.
+A dark slate-teal theme for [Omarchy Linux](https://omarchy.org/) 4.6 built from a quiet backstage scene of a Taiwanese opera android. It includes a matched [Ghostty](https://ghostty.org/) theme, a custom [Fastfetch](https://github.com/fastfetch-cli/fastfetch) pixel-art layout, a backstage lights-up intro, and an animated portrait loop.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-EA7260?style=flat-square&labelColor=101719)](https://omarchy.org/)
 [![Dark Mode](https://img.shields.io/badge/Mode-Dark-2E4347?style=flat-square&labelColor=101719)](#color-palette)
 [![WCAG 2.1 AAA body · AA ANSI](https://img.shields.io/badge/WCAG%202.1-AAA%20body%20%C2%B7%20AA%20ANSI-7BC99C?style=flat-square&labelColor=101719)](#color-palette)
 [![Ghostty Extra](https://img.shields.io/badge/Ghostty-Extra-689EE0?style=flat-square&labelColor=101719)](#ghostty-theme)
 [![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Extra-DC8CC2?style=flat-square&labelColor=101719)](#fastfetch-layout)
-[![FFmpeg Zoom Intro](https://img.shields.io/badge/Intro-2560x1440%2060fps-E6C476?style=flat-square&labelColor=101719)](#zoom-intro)
+[![Intro and Loop](https://img.shields.io/badge/Wallpaper-Intro%20%26%20Loop-E6C476?style=flat-square&labelColor=101719)](#backstage-intro-and-animated-loop)
 [![MIT License](https://img.shields.io/badge/License-MIT-86989B?style=flat-square&labelColor=101719)](LICENSE)
 
 </div>
@@ -30,17 +30,39 @@ Beside her sits a red plastic stool. A second jade costume lies folded across it
 |---|---|
 | ![Ghostty coding workspace](screenshots/ghostty-coding.png) | ![Tiled workflow with Omarchy menu](screenshots/workflow-tiled.png) |
 
-### Zoom intro
+### Backstage intro and animated loop
 
-On login or a theme switch, Omarchy plays `backgrounds/intros/01-jade-encore.mp4` (`2560x1440`, `60 fps`, `5.0 seconds`, `300` frames, `bt709`, no audio, `5.0 MB`). The clip starts at `1.12x` zoom on focus point `(0.71, 0.38)` across her porcelain face and crown. It eases out smoothly to `1.00x` so the final frame matches the still wallpaper `backgrounds/01-jade-encore.jpeg` (`2720x1530`, sRGB). The preview below plays at `16 fps` (`93` frames, `768x432` WebP) to keep page size small.
+On login or a theme switch, Omarchy plays `backgrounds/intros/01-jade-encore.mp4` (`2560x1440`, `24 fps`, `8.0 seconds`, `192` frames, `bt709`, no audio, `5.2 MB`). The scene starts in dim cool backstage shadow. Soft studio key light rises across the wall, porcelain face, enamel crown, jade robe, and red stool. She completes one calm blink and lands on the exact still wallpaper (`42.69 dB` final-frame PSNR).
 
-<div align="center">
-<img src="screenshots/zoom-preview.webp" width="768" alt="Jade Encore animated WebP preview (16 fps) of the 60 fps ease-out zoom intro">
-</div>
+The intro hands off to `backgrounds/loops/01-jade-encore.mp4` (`2560x1440`, `24 fps`, `6.0 seconds`, `144` frames, `bt709`, no audio, `4.4 MB`). She takes one slow breath, completes one quiet blink, and settles back to exact still pixels (`44.2 dB` start and `50.9 dB` restart PSNR). The dark left studio wall, red plastic stool, and folded jade costume stay locked to exact `01-jade-encore.jpeg` pixels. Both previews below run at `16 fps` (`768x432` WebP) to keep page size small. You can [turn the animated wallpaper off or on](#disable-or-enable-the-animated-wallpaper) with one command.
+
+| Backstage lights-up intro (plays once) | Living-portrait loop (plays continuously) |
+|---|---|
+| <img src="screenshots/intro-preview.webp" width="400" alt="Jade Encore animated WebP preview (16 fps) of the 24 fps backstage lights-up intro"> | <img src="screenshots/loop-preview.webp" width="400" alt="Jade Encore animated WebP preview (16 fps) of the 24 fps living-portrait loop"> |
 
 ### Palette card
 
 ![Jade Encore palette card](screenshots/palette.png)
+
+## Disable or enable the animated wallpaper
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
+
+**Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a GeForce RTX 2080 Ti desktop, the card drew about 90 W with a loop and about 50 W with the still wallpaper. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ## Color palette
 
@@ -111,8 +133,8 @@ Jade Encore works completely from `colors.toml` and `shell.toml`. Omarchy genera
 
 The two install paths place different file sets on disk:
 
-- Name-based Marketplace checkout copies files that match the registry's allowed endings across all folders (`*.toml`, `README.md`, `LICENSE`, images, videos, and `*.txt`). That installs 14 of the 20 repository files (`colors.toml`, `shell.toml`, `backgrounds/`, `preview.png`, `screenshots/`, `extras/fastfetch/logo*.txt`, `README.md`, and `LICENSE`) and omits `btop.theme`, `chromium.theme`, `extras/ghostty/jade-encore`, and `*.jsonc`.
-- Direct Git URL install (`omarchy theme install <url>`) clones all 20 repository files into `~/.config/omarchy/themes/jade-encore`, with `btop.theme`, `chromium.theme`, and the data-only `extras/` folder.
+- Name-based Marketplace checkout copies files that match the registry's allowed endings across all folders (`*.toml`, `README.md`, `LICENSE`, images, videos, and `*.txt`). That installs 16 of the 22 repository files (`colors.toml`, `shell.toml`, `backgrounds/`, `preview.png`, `screenshots/`, `extras/fastfetch/logo*.txt`, `README.md`, and `LICENSE`) and omits `btop.theme`, `chromium.theme`, `extras/ghostty/jade-encore`, and `*.jsonc`.
+- Direct Git URL install (`omarchy theme install <url>`) clones all 22 repository files into `~/.config/omarchy/themes/jade-encore`, with `btop.theme`, `chromium.theme`, and the data-only `extras/` folder.
 
 All helper scripts and theme-set hooks live in [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras). Those scripts download any missing extra files from GitHub after a Marketplace checkout.
 
@@ -123,11 +145,12 @@ All helper scripts and theme-set hooks live in [omarchy-theme-extras](https://gi
 | `btop.theme` | Matching slate-teal, jade, antique gold, and lacquer-red gradients for btop |
 | `chromium.theme` | Browser frame color (`16,23,25`) matching `dark_background` |
 | `backgrounds/01-jade-encore.jpeg` | Original wallpaper (`2720x1530`, sRGB, preserved without recompression) |
-| `backgrounds/intros/01-jade-encore.mp4` | Supersampled zoom intro, `2560x1440`, `60 fps`, `5.0 s`, `bt709`, no audio, `5.0 MB` |
+| `backgrounds/intros/01-jade-encore.mp4` | Backstage lights-up intro, `2560x1440`, `24 fps`, `8.0 s`, `bt709`, no audio, `5.2 MB` |
+| `backgrounds/loops/01-jade-encore.mp4` | Living-portrait loop, `2560x1440`, `24 fps`, `6.0 s`, `bt709`, no audio, `4.4 MB` |
 | `preview.png` | Desktop hero preview for Omarchy Marketplace |
 | `extras/ghostty/jade-encore` | Standalone Ghostty 16-color theme with 1:1 parity to `colors.toml` |
 | `extras/fastfetch/` | Full (`86x27`) and compact (`61x18`) pixel-art Fastfetch layouts (data files only) |
-| `screenshots/` | Desktop hero, coding, tiled workflow, `16 fps` WebP zoom preview, and palette card |
+| `screenshots/` | Desktop hero, coding, tiled workflow, `16 fps` WebP intro and loop previews, and palette card |
 
 ## Install
 
@@ -190,15 +213,11 @@ For smaller terminals (`61` columns by `18` rows with a 28-column cropped sprite
 
 The script saves your existing layout as `default.jsonc` and restores it when you switch to another theme.
 
-#### Zoom intro
+#### Intro and animated loop
 
-Omarchy plays `backgrounds/intros/01-jade-encore.mp4` automatically on login and theme switches. You do not need an install step. To disable all Omarchy intros, run `omarchy theme bg intro disable`.
+Omarchy plays `backgrounds/intros/01-jade-encore.mp4` on login and theme switches, then hands off to `backgrounds/loops/01-jade-encore.mp4`. You do not need an install step. To disable all Omarchy intros, run `omarchy theme bg intro disable`. To disable animated loops, run `./loop.sh off`.
 
-To render the zoom intro at another size, such as 4K:
-
-```bash
-./render-intro.sh jade-encore --res 3840x2160
-```
+To render a zoom-only fallback intro instead, run `./render-intro.sh jade-encore`.
 
 #### Remove the extras
 
@@ -209,6 +228,6 @@ To render the zoom intro at another size, such as 4K:
 
 ## Credits and license
 
-Artwork: `Jade Encore / 空凳候場` (`backgrounds/01-jade-encore.jpeg`, `2720x1530`, preserved without recompression from the source JPEG).
+Artwork: `Jade Encore / 空凳候場` (`backgrounds/01-jade-encore.jpeg`, `2720x1530`, preserved without recompression from the source JPEG). Google Veo 3.1 generated the 1080p motion drafts for the backstage intro and portrait loop. Local scripts enlarged both clips to `2560x1440` with Lanczos scaling and composited static areas against exact wallpaper pixels.
 
 Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`) for [Omarchy Linux](https://omarchy.org), [Ghostty](https://ghostty.org), and [Fastfetch](https://github.com/fastfetch-cli/fastfetch). Licensed under the [MIT License](LICENSE).
