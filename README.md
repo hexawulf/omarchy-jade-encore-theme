@@ -4,6 +4,8 @@
 
 A dark slate-teal theme for [Omarchy Linux](https://omarchy.org/) 4.6 built from a quiet backstage scene of a Taiwanese opera android. It includes a matched [Ghostty](https://ghostty.org/) theme, a custom [Fastfetch](https://github.com/fastfetch-cli/fastfetch) pixel-art layout, a backstage lights-up intro, and an animated portrait loop.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/jade-encore)
+
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-EA7260?style=flat-square&labelColor=101719)](https://omarchy.org/)
 [![Dark Mode](https://img.shields.io/badge/Mode-Dark-2E4347?style=flat-square&labelColor=101719)](#color-palette)
 [![WCAG 2.1 AAA body · AA ANSI](https://img.shields.io/badge/WCAG%202.1-AAA%20body%20%C2%B7%20AA%20ANSI-7BC99C?style=flat-square&labelColor=101719)](#color-palette)
